@@ -1,0 +1,54 @@
+# Variables de entorno con credenciales
+.env
+.env.local
+.env.production
+.env.*.local
+
+# Secrets
+*.key
+*.pem
+
+# Docker
+.dockerignore
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Dependencies
+node_modules/
+target/
+build/
+dist/
+
+# Logs
+*.log
+npm-debug.log*
+
+# Python (por si acaso)
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+venv/
+env/
+
+# Uploads y backups
+uploads/
+backups/
+
+# Qodo
+.qodo/
+
+# Dumps locales de BD (NO *.sql genérico)
+*.dump
+*.backup
+*.sql.gz
+*.sqlite3
+*.db
